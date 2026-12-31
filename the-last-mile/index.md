@@ -26,7 +26,14 @@ title: "The Last Mile"
   color:#fff;border-radius:3px;font-family:'Fraunces',serif;font-size:0.9rem}
 .start-btn:hover{opacity:0.88;text-decoration:none}
 
-@media(max-width:600px){
+/* Side by side: the back keeps the front's 2:3 shape and its text scales with it */
+@media(min-width:701px){
+  .back-cover{aspect-ratio:2/3;align-self:start;container-type:inline-size}
+  .back-cover p{font-size:4.1cqw}
+  .back-cover .bc-hook{font-size:5.4cqw}
+  .back-cover .bc-foot{font-size:3.9cqw}
+}
+@media(max-width:700px){
   .covers{grid-template-columns:1fr;max-width:320px;margin-left:auto;margin-right:auto}
 }
 </style>
