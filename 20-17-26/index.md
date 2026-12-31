@@ -54,5 +54,5 @@ title: "20.17.26: En Nenjil Kudiyirukkum"
     <p>A political-philosophical thriller about cinema, youth, inheritance, memory, manufactured movements, and the invisible hands that arrange the future before people realize the room has opened.</p>
   </div>
 
-  <p class="cs-series">Part of <a href="{{ site.baseurl }}/">The Fracture Novels</a> by Arul Anand.</p>
+  <p class="cs-series">Part of <a href="{{ site.baseurl }}/#fracture-novels">The Fracture Novels</a> by Arul Anand.</p>
 </div>

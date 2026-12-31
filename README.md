@@ -1,10 +1,16 @@
 # Arul Anand
 
-**Political fiction at the seam between history and imagination.**
+**Novels about systems under strain and the human decisions inside them.**
 
-> A nation appears united — until a single moment exposes its deepest fractures.
+This is the author home of Arul Anand. The live site: **[i-m-arul.github.io](https://i-m-arul.github.io/books)**
 
-This is the author home of Arul Anand — novels about systems under strain and the human decisions inside them. The live site: **[i-m-arul.github.io](https://i-m-arul.github.io/books)**
+---
+
+## Standalone
+
+| | Book | |
+|---|---|---|
+| **The Last Mile** | [*A corporate aviation thriller*](books/the-last-mile/README.md) | [Read the sample →](https://i-m-arul.github.io/books/the-last-mile/) |
 
 ---
 
@@ -25,13 +31,13 @@ A series of political thrillers, each taking a single date as its fault line and
 
 ## About the Author
 
-Arul Anand writes political fiction at the seam between history and imagination.
+Arul Anand writes political fiction and thrillers.
 
 
 ---
 
 ## About This Repository
 
-This is the official author site and catalog. It hosts series information, synopses, and links to purchase the books. Full text is published **exclusively on Amazon Kindle** and is not reproduced here.
+This is the official author site and catalog. It hosts book information, synopses, reading pages, and links to purchase the books. Only a sample of *The Last Mile* is published here.
 
 © Arul Anand. All rights reserved.

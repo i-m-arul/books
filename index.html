@@ -5,8 +5,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Fracture Novels — Arul Anand</title>
-<meta name="description" content="The Fracture Novels by Arul Anand — a political fiction series tracing the moments that broke modern India open.">
+<title>Arul Anand — Novels</title>
+<meta name="description" content="Novels by Arul Anand: The Last Mile, a corporate aviation thriller, and The Fracture Novels, a political fiction series.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -23,18 +23,23 @@
     background-image:radial-gradient(circle at 50% 0,rgba(0,0,0,.025),transparent 60%);
   }
   .wrap{max-width:920px;margin:0 auto;padding:0 28px}
-  header{text-align:center;padding:80px 0 48px;border-bottom:3px double var(--ink)}
+  header{text-align:center;padding:48px 0 32px;border-bottom:3px double var(--ink)}
   .kicker{font-family:'Newsreader';font-style:italic;color:var(--oxblood);letter-spacing:.04em;font-size:1rem;margin-bottom:14px}
   h1{font-family:'Fraunces';font-weight:900;font-size:clamp(2.8rem,7vw,5rem);line-height:.95;letter-spacing:-.02em}
   .byline{font-family:'Fraunces';font-weight:400;font-size:1.2rem;margin-top:18px;color:var(--faded);letter-spacing:.08em;text-transform:uppercase}
   .lede{font-style:italic;font-size:1.4rem;max-width:620px;margin:54px auto 10px;text-align:center;color:var(--ink)}
   .series-note{max-width:640px;margin:28px auto 0;text-align:center;color:var(--faded)}
-  .books{margin:80px 0 40px;display:flex;flex-direction:column;gap:0}
+  .books{margin:56px 0 40px;display:flex;flex-direction:column;gap:0}
+  .featured{margin:0}
+  .featured .book,.featured .book:last-child{border:0}
+  .shelf{margin-top:24px;padding-top:56px;border-top:3px double var(--ink);text-align:center;scroll-margin-top:16px}
+  .shelf h2{font-family:'Fraunces';font-weight:900;font-size:clamp(2rem,5vw,3.2rem);line-height:1;letter-spacing:-.02em}
+  .shelf .lede{margin-top:28px}
   .book{border-top:1px solid var(--rule);padding:48px 0;display:grid;grid-template-columns:170px 1fr;gap:38px;align-items:start}
   .book:last-child{border-bottom:1px solid var(--rule)}
   .date-tag{font-family:'Fraunces';font-weight:900;font-size:1.9rem;line-height:1;color:var(--oxblood);border:2px solid var(--ink);padding:18px 10px;text-align:center;letter-spacing:-.02em}
   .book-num{display:block;font-family:'Newsreader';font-style:italic;font-weight:400;font-size:.7rem;color:var(--faded);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
-  .book h2{font-family:'Fraunces';font-weight:600;font-size:2rem;line-height:1.05;letter-spacing:-.01em;margin-bottom:8px}
+  .book h2,.book h3{font-family:'Fraunces';font-weight:600;font-size:2rem;line-height:1.05;letter-spacing:-.01em;margin-bottom:8px}
   .book .tagline{font-style:italic;color:var(--oxblood);margin-bottom:16px;font-size:1.15rem}
   .book p{margin-bottom:14px}
   .read-btn{display:inline-block;margin-top:10px;font-family:'Fraunces';font-weight:500;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;color:var(--paper);background:var(--ink);padding:12px 26px;text-decoration:none;transition:background .2s}
@@ -53,19 +58,41 @@
     body{font-size:18px}
     .read-btn,.kindle-btn{display:block;text-align:center;width:100%;margin:10px 0 0 0}
     .ku{margin-top:8px}
+    .featured .cover{max-width:250px;margin:0 auto}
   }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="kicker">A political fiction series</div>
-    <h1>The Fracture<br>Novels</h1>
-    <div class="byline">Arul Anand</div>
+    <div class="kicker">The author's shelf</div>
+    <h1>Arul Anand</h1>
+    <div class="byline">Novels</div>
   </header>
+
+  <section class="books featured">
+    <article class="book">
+      <div class="cover-col">
+        <img class="cover" src="{{ site.baseurl }}/assets/covers/the-last-mile.jpg" alt="Cover of The Last Mile">
+      </div>
+      <div>
+        <span class="book-num">Standalone Novel</span>
+        <h2>The Last Mile</h2>
+        <p class="tagline">A career destroyed. A rival's offer. A truth that changes everything.</p>
+        <p>Twenty years at Aeronova Airways end with one board meeting, and Arjun Varma is left carrying the blame for the programme he built.</p>
+        <p>A year later a rival airline asks for his help, and the further he looks into the other side, the more familiar it becomes. A corporate aviation thriller.</p>
+        <a class="read-btn" href="{{ site.baseurl }}/the-last-mile/">Read the Sample &rarr;</a>
+      </div>
+    </article>
+  </section>
+
+  <div class="shelf" id="fracture-novels">
+    <div class="kicker">A political fiction series</div>
+    <h2>The Fracture Novels</h2>
 
   <p class="lede">A nation appears united — until a single moment exposes its deepest fractures.</p>
   <p class="series-note">Each book takes a single date as its fault line and traces the tremors outward — through politics, bureaucracy, intelligence agencies, and the street. History, reimagined from inside the silences that shaped it.</p>
+  </div>
 
   <section class="books">
 
@@ -76,7 +103,7 @@
       </div>
       <div>
         <span class="book-num">Book Three — Coming Soon</span>
-        <h2>En Nenjil Kudiyirukkum</h2>
+        <h3>En Nenjil Kudiyirukkum</h3>
         <p style="font-style:italic;color:var(--faded);font-size:0.9rem;margin:-4px 0 14px">"Who Lives in My Heart"</p>
         <p class="tagline">History does not begin when a leader arrives. It begins when the chair becomes empty.</p>
         <p>In May 2026, Tamil Nadu appears to be watching an election. But at exactly 20:17:26, an experimental prediction system detects something no poll, party, or journalist can explain: <em>Historical Space.</em></p>
@@ -92,7 +119,7 @@
       </div>
       <div>
         <span class="book-num">Book Two</span>
-        <h2>Shadows of History</h2>
+        <h3>Shadows of History</h3>
         <p class="tagline">History fractured in thirteen seconds.</p>
         <p>Everyone remembers what happened. Few remember how ordinary it felt before it did. A gripping historical thriller revisiting the assassination of Rajiv Gandhi — not as a single act of violence, but as the inevitable outcome of overlooked warnings and silences that stretched across years.</p>
         <p>Set against post-1984 India, it traces the tensions linking New Delhi, Tamil Nadu, and Sri Lanka through journalists, intelligence officers, and bystanders. Not a tale of ignorance, but of awareness without action.</p>
@@ -109,7 +136,7 @@
       </div>
       <div>
         <span class="book-num">Book One</span>
-        <h2>A Nation on the Edge</h2>
+        <h3>A Nation on the Edge</h3>
         <p class="tagline">Power shifts overnight. The fault lines surface.</p>
         <p>Inspired by the assassination of India's Prime Minister and the chain of events that followed. Told through multiple perspectives, it explores how decisions made in silence, warnings ignored, and loyalties questioned culminate in an act that alters history.</p>
         <p>Not just the story of an assassination, but of a system under strain — where ideology, fear, and ambition collide. Was the tragedy inevitable, or the result of fractures no one chose to see?</p>
@@ -123,8 +150,7 @@
 
   <footer>
     <span class="author-name">Arul Anand</span>
-    <p style="font-style:italic;margin-bottom:6px">Political fiction at the seam between history and imagination.</p>
-    <p>&copy; Arul Anand. Free to read online &mdash; not for reproduction.</p>
+    <p>&copy; Arul Anand. All rights reserved.</p>
   </footer>
 </div>
 </body>

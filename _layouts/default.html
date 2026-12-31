@@ -5,7 +5,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }} — {{ site.title }}</title>
+<title>{{ page.title }} — {% if page.standalone %}{{ site.title }}{% else %}{{ site.series }}{% endif %}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -30,7 +30,7 @@ h1,h2,h3{font-family:'Fraunces',Georgia,serif}
   color:var(--accent);letter-spacing:0.01em;text-decoration:none}
 .site-header .brand:hover{text-decoration:none;opacity:0.85}
 .site-header nav{margin-left:auto;font-family:'Fraunces',serif;font-size:0.85rem;
-  display:flex;gap:1.4rem}
+  display:flex;gap:1.4rem;flex-wrap:wrap}
 .site-header nav a{color:var(--muted)}
 .site-header nav a:hover{color:var(--accent);text-decoration:none}
 .container{max-width:700px;margin:0 auto;padding:2.5rem 1.5rem}
@@ -44,18 +44,31 @@ footer{text-align:center;padding:2rem 1.5rem;color:var(--muted);
 </head>
 <body>
 <header class="site-header">
-  <a href="{{ site.baseurl }}/" class="brand">The Fracture Novels</a>
+  {% if page.standalone %}
+  <a href="{{ site.baseurl }}/" class="brand">Arul Anand</a>
   <nav>
+    <a href="{{ site.baseurl }}/the-last-mile/">The Last Mile</a>
+    <a href="{{ site.baseurl }}/#fracture-novels">The Fracture Novels</a>
+  </nav>
+  {% else %}
+  <a href="{{ site.baseurl }}/#fracture-novels" class="brand">The Fracture Novels</a>
+  <nav>
+    <a href="{{ site.baseurl }}/">Arul Anand</a>
     <a href="{{ site.baseurl }}/31-10-84/">31.10.84</a>
     <a href="{{ site.baseurl }}/21-05-91/">21.05.91</a>
     <a href="{{ site.baseurl }}/20-17-26/" style="opacity:0.55">20.17.26</a>
   </nav>
+  {% endif %}
 </header>
 {{ content }}
 <footer>
   <p style="font-family:'Fraunces',serif;font-size:1rem;font-weight:600;color:var(--text);margin-bottom:0.3rem">Arul Anand</p>
+  {% if page.standalone %}
+  <p>&copy; Arul Anand. All rights reserved.</p>
+  {% else %}
   <p style="font-style:italic;margin-bottom:0.5rem">Political fiction at the seam between history and imagination.</p>
   <p>&copy; Arul Anand. Free to read online &mdash; not for reproduction.</p>
+  {% endif %}
 </footer>
 </body>
 </html>

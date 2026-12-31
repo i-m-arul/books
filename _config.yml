@@ -1,8 +1,8 @@
-title: The Fracture Novels
-description: "The Fracture Novels by Arul — historical fiction, free to read online"
+title: Arul Anand
+description: "Novels by Arul Anand: The Last Mile and The Fracture Novels"
 url: "https://i-m-arul.github.io"
 baseurl: "/books"
-author: Arul
+author: Arul Anand
 series: The Fracture Novels
 exclude:
   - generate_site.py

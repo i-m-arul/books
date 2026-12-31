@@ -53,3 +53,9 @@
       label: "Chapter Seven: Succession"
     - slug: epilogue
       label: "Epilogue: 31.10.84"
+
+"the-last-mile":
+  title: "The Last Mile"
+  chapters:
+    - slug: chapter-01
+      label: "1 — The Last Meeting"
