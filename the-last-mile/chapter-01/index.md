@@ -46,6 +46,8 @@ It was a familiar exchange. Arjun had heard variations of it for years. At execu
 
 He was not the only person who understood the airline. He was, however, one of the few who could move between loyalty economics, corporate account negotiations, customer service, distribution and technology without treating them as separate conversations. That was the skill ORBIT had been built around. It was also why so much of the programme had become associated with him.
 
+* * *
+
 At 8:42 on a Tuesday morning, Arjun Varma understood that twenty years at Aeronova were coming to an end.
 
 Not literally. His office was still there. His photographs were still on the walls. His name remained on the executive directory, and his access card would probably work for another few hours.
@@ -57,6 +59,8 @@ The board had called it an emergency meeting.
 Arjun had expected a difficult conversation.
 
 He had not expected the decision to be so final.
+
+Everyone else, it would turn out, had already held the meeting.
 
 He was simply the only person in the room who seemed prepared to attend it.
 
@@ -367,14 +371,6 @@ At the end, Elliot had asked a different question. If the company decided that t
 Arjun had said that he would support a decision made for the right reasons. He had not said he would agree with every part of it. Elliot had accepted the distinction and moved on.
 
 Now, looking around the boardroom, Arjun understood that the distinction had not survived the intervening twelve days. The commercial decision and the personnel decision had arrived together, presented as though one naturally followed the other.
-
-He remembered it clearly. Elliot had asked him to remain after the other executives left. They had discussed the commercial partner, the revised timeline and the possibility of restructuring the programme.
-
-Elliot had asked whether Arjun believed the situation could be recovered.
-
-Arjun had said yes.
-
-Elliot had not disagreed.
 
 "Understood," Arjun said.
 
