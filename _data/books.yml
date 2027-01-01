@@ -55,7 +55,9 @@
       label: "Epilogue: 31.10.84"
 
 "the-last-mile":
-  title: "The Last Mile"
+  title: "08:42: The Last Mile"
   chapters:
+    - slug: prologue
+      label: "Prologue"
     - slug: chapter-01
       label: "1 — The Last Meeting"

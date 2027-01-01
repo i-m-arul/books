@@ -1,4 +1,4 @@
-# The Last Mile
+# 08:42: The Last Mile
 
 ### A corporate aviation thriller
 
@@ -14,7 +14,7 @@ At 8:42 on a Tuesday morning, Arjun Varma understands that twenty years at Aeron
 
 ## Read a Sample
 
-**[Read Chapter 1 →](https://i-m-arul.github.io/books/the-last-mile/chapter-01/)**
+**[Read the Prologue and Chapter 1 →](https://i-m-arul.github.io/books/the-last-mile/prologue/)**
 
 ---
 

@@ -2,10 +2,10 @@
 layout: chapter
 standalone: true
 book_slug: the-last-mile
-book_title: "The Last Mile"
+book_title: "08:42: The Last Mile"
 title: "The Last Meeting"
-prev_url: ""
-prev_title: ""
+prev_url: "/the-last-mile/prologue/"
+prev_title: "Nine-Fourteen"
 next_url: ""
 next_title: ""
 ---
@@ -74,7 +74,7 @@ He checked his watch.
 
 The meeting was supposed to have started four minutes earlier.
 
-There were nine people around the table. Eight had arrived before him.
+Six people would take part in the meeting. Five of them had arrived before him.
 
 Elliot Mercer, Aeronova's chief executive, sat at the far end. To his right was Sofia Bennett, the general counsel. Beside her sat Richard Harlan, chairman of the board's commercial strategy committee. Two other directors had joined remotely. Their faces appeared on the wall display, both wearing the careful expressions of people who had already read the documents.
 
@@ -88,13 +88,13 @@ That was the first thing Arjun found unusual.
 
 He placed his folder on the table and took the empty seat opposite Elliot.
 
-"Good morning."
+“Good morning.”
 
 A few people acknowledged him.
 
 Elliot glanced at the clock.
 
-"Let's get started."
+“Let's get started.”
 
 Sofia pressed a button on the conference console. The wall display changed.
 
@@ -118,29 +118,29 @@ The investment had been substantial. So had the expectations.
 
 Arjun looked at the title slide.
 
-"We're not reviewing the quarterly progress, are we?"
+“We're not reviewing the quarterly progress, are we?”
 
 Nobody answered immediately.
 
 Richard Harlan adjusted his glasses.
 
-"We've received the independent assessment."
+“We've received the independent assessment.”
 
-"I read it."
+“I read it.”
 
-"Then you understand the concerns."
+“Then you understand the concerns.”
 
-"I understand the findings. I don't agree with all of them."
+“I understand the findings. I don't agree with all of them.”
 
 Richard looked towards Elliot.
 
 Elliot folded his hands.
 
-"Let's keep this focused, Arjun."
+“Let's keep this focused, Arjun.”
 
 Arjun leaned back.
 
-"Of course."
+“Of course.”
 
 Sofia moved to the next slide.
 
@@ -160,35 +160,35 @@ The last item occupied an entire paragraph.
 
 Arjun read it twice.
 
-"Who commissioned this assessment?"
+“Who commissioned this assessment?”
 
-"The executive committee," Richard said.
+“The executive committee,” Richard said.
 
-"Which part of the executive committee?"
+“Which part of the executive committee?”
 
-"Does that distinction matter?"
+“Does that distinction matter?”
 
-"It matters if we're discussing accountability."
+“It matters if we're discussing accountability.”
 
 Richard's expression tightened.
 
 Elliot intervened.
 
-"The review was commissioned following the concerns raised during the last investment committee meeting. It was conducted independently. The findings have been circulated to the board."
+“The review was commissioned following the concerns raised during the last investment committee meeting. It was conducted independently. The findings have been circulated to the board.”
 
 Arjun looked at the document in front of him.
 
-"Three weeks ago, I presented a recovery plan. We agreed to address the integration dependencies in phases. The first commercial release was still achievable."
+“Three weeks ago, I presented a recovery plan. We agreed to address the integration dependencies in phases. The first commercial release was still achievable.”
 
-"Your recovery plan assumed the existing partnership would continue," Richard said.
+“Your recovery plan assumed the existing partnership would continue,” Richard said.
 
-"That was the working assumption."
+“That was the working assumption.”
 
-"It is no longer the working assumption."
+“It is no longer the working assumption.”
 
 Arjun looked at him.
 
-"That would have been useful to know before the review."
+“That would have been useful to know before the review.”
 
 There was a pause.
 
@@ -196,13 +196,13 @@ Elliot glanced at Sofia.
 
 She turned another page.
 
-"The board has considered the contractual exposure associated with the current implementation. We have also reviewed the implications of continuing with the existing commercial partner."
+“The board has considered the contractual exposure associated with the current implementation. We have also reviewed the implications of continuing with the existing commercial partner.”
 
 Arjun waited.
 
-"Go on."
+“Go on.”
 
-"The recommendation is to terminate the partnership and suspend the ORBIT programme with immediate effect."
+“The recommendation is to terminate the partnership and suspend the ORBIT programme with immediate effect.”
 
 For a moment, the room seemed unusually quiet.
 
@@ -212,39 +212,39 @@ He had expected questions about the vendor. He had expected scrutiny of the budg
 
 He had not expected a decision that appeared to have been made before anyone entered the room.
 
-"Suspension or termination?"
+“Suspension or termination?”
 
-"Suspension of the programme," Sofia replied. "Termination of the current commercial agreement."
+“Suspension of the programme,” Sofia replied. “Termination of the current commercial agreement.”
 
-"Those are two different decisions."
+“Those are two different decisions.”
 
-"They are."
+“They are.”
 
-"Has the vendor been informed?"
+“Has the vendor been informed?”
 
-"Not yet."
+“Not yet.”
 
-"Then we need to be careful about the sequence. There are contractual notification requirements. We have implementation commitments, data migration obligations and outstanding deliverables. If we terminate without addressing those, we'll create a second problem while trying to resolve the first."
+“Then we need to be careful about the sequence. There are contractual notification requirements. We have implementation commitments, data migration obligations and outstanding deliverables. If we terminate without addressing those, we'll create a second problem while trying to resolve the first.”
 
 Richard shifted in his chair.
 
-"We're aware of the contractual position."
+“We're aware of the contractual position.”
 
-"Then you know this isn't simply a matter of sending a letter."
+“Then you know this isn't simply a matter of sending a letter.”
 
-"Arjun," Elliot said, "we've reviewed the implications."
+“Arjun,” Elliot said, “we've reviewed the implications.”
 
 Arjun turned towards him.
 
-"Have we reviewed the alternative?"
+“Have we reviewed the alternative?”
 
-"Yes."
+“Yes.”
 
-"Which alternative?"
+“Which alternative?”
 
 Elliot's expression remained neutral.
 
-"The alternative of continuing."
+“The alternative of continuing.”
 
 Arjun looked around the table.
 
@@ -252,23 +252,23 @@ Nobody seemed particularly interested in discussing it.
 
 He opened his folder and removed a printed document.
 
-"I brought the revised implementation schedule. It addresses the three outstanding integration dependencies. Two can be resolved without additional vendor expenditure. The third requires a change to the sequencing, not the architecture."
+“I brought the revised implementation schedule. It addresses the three outstanding integration dependencies. Two can be resolved without additional vendor expenditure. The third requires a change to the sequencing, not the architecture.”
 
 He slid copies towards Sofia and Richard.
 
-"The commercial model remains viable. We've already validated the customer identity framework. The loyalty integration is further along than the assessment suggests. The corporate travel component is behind schedule, but that's recoverable."
+“The commercial model remains viable. We've already validated the customer identity framework. The loyalty integration is further along than the assessment suggests. The corporate travel component is behind schedule, but that's recoverable.”
 
 Richard didn't pick up the document.
 
-"The board has made its decision."
+“The board has made its decision.”
 
-"Then why am I here?"
+“Then why am I here?”
 
 It was the first question that changed the atmosphere in the room.
 
 Elliot looked directly at him.
 
-"Because we need to discuss what happens next."
+“Because we need to discuss what happens next.”
 
 Arjun closed the folder.
 
@@ -284,29 +284,29 @@ Him.
 
 He had spent enough years in executive meetings to recognize when a discussion had moved beyond its stated subject.
 
-"All right," he said. "What happens next?"
+“All right,” he said. “What happens next?”
 
 Elliot took a moment.
 
-"The ORBIT programme has become closely associated with your organization. You've been its executive sponsor since inception. The board believes we need a different leadership structure going forward."
+“The ORBIT programme has become closely associated with your organization. You've been its executive sponsor since inception. The board believes we need a different leadership structure going forward.”
 
-"Meaning?"
+“Meaning?”
 
-"Your current position is no longer sustainable."
+“Your current position is no longer sustainable.”
 
 Arjun looked at him.
 
-"Are you asking me to step down?"
+“Are you asking me to step down?”
 
-"We're asking you to consider an immediate transition out of your current responsibilities."
+“We're asking you to consider an immediate transition out of your current responsibilities.”
 
-"That's a carefully constructed sentence."
+“That's a carefully constructed sentence.”
 
 Sofia intervened.
 
-"Arjun, the company would like to handle this in an orderly way. There are employment and contractual matters that need to be addressed separately."
+“Arjun, the company would like to handle this in an orderly way. There are employment and contractual matters that need to be addressed separately.”
 
-"Such as my separation agreement?"
+“Such as my separation agreement?”
 
 Nobody spoke.
 
@@ -314,7 +314,7 @@ Arjun glanced at Elliot.
 
 The CEO gave a small nod.
 
-"Yes."
+“Yes.”
 
 Arjun looked down at the table.
 
@@ -324,21 +324,21 @@ He had learned that early. A delayed approval, an unexplained change in reportin
 
 He had also learned not to confuse silence with agreement.
 
-"How long has this been under discussion?" he asked.
+“How long has this been under discussion?” he asked.
 
 Richard answered.
 
-"That isn't relevant to the decision."
+“That isn't relevant to the decision.”
 
-"It is relevant to me."
+“It is relevant to me.”
 
-"The board has been reviewing the programme for several weeks."
+“The board has been reviewing the programme for several weeks.”
 
-"That wasn't my question."
+“That wasn't my question.”
 
 Elliot looked towards Richard.
 
-"Since the last investment committee meeting," he said.
+“Since the last investment committee meeting,” he said.
 
 Arjun nodded.
 
@@ -372,31 +372,31 @@ Arjun had said that he would support a decision made for the right reasons. He h
 
 Now, looking around the boardroom, Arjun understood that the distinction had not survived the intervening twelve days. The commercial decision and the personnel decision had arrived together, presented as though one naturally followed the other.
 
-"Understood," Arjun said.
+“Understood,” Arjun said.
 
 Richard seemed almost disappointed by the lack of resistance.
 
-"You should also understand that the board expects accountability. We cannot continue to invest in a programme that has failed to meet its commitments."
+“You should also understand that the board expects accountability. We cannot continue to invest in a programme that has failed to meet its commitments.”
 
 Arjun looked at him.
 
-"Which commitment?"
+“Which commitment?”
 
-"The programme milestones."
+“The programme milestones.”
 
-"Which milestone?"
+“Which milestone?”
 
 Richard glanced at the report.
 
-"The original implementation schedule."
+“The original implementation schedule.”
 
-"The original schedule was revised twice with board approval."
+“The original schedule was revised twice with board approval.”
 
-"Under your leadership."
+“Under your leadership.”
 
-"Yes."
+“Yes.”
 
-"Then the responsibility is yours."
+“Then the responsibility is yours.”
 
 Arjun let the statement sit.
 
@@ -408,17 +408,17 @@ He could have done all of that.
 
 Instead, he looked at Elliot.
 
-"Is this your decision?"
+“Is this your decision?”
 
 Elliot didn't answer immediately.
 
-"It's the board's decision."
+“It's the board's decision.”
 
-"That's not what I asked."
+“That's not what I asked.”
 
 For the first time that morning, Elliot looked uncomfortable.
 
-"I support the recommendation."
+“I support the recommendation.”
 
 Arjun nodded.
 
@@ -436,7 +436,7 @@ Perhaps trust simply had an expiry date.
 
 Sofia placed a document in front of him.
 
-"This outlines the proposed transition arrangements. The company would like you to take personal leave with immediate effect while we finalize the separation terms and complete the internal transition."
+“This outlines the proposed transition arrangements. The company would like you to take personal leave with immediate effect while we finalize the separation terms and complete the internal transition.”
 
 Arjun looked at the first page.
 
@@ -446,13 +446,13 @@ It was a leave arrangement.
 
 His title remained unchanged. His employment status would remain in place during the transition period. The document referred to a temporary suspension of his operational responsibilities.
 
-"How long?" he asked.
+“How long?” he asked.
 
-"We're proposing two weeks initially," Sofia said. "We'll review the arrangements before then."
+“We're proposing two weeks initially,” Sofia said. “We'll review the arrangements before then.”
 
-"Am I expected to return?"
+“Am I expected to return?”
 
-"We'll discuss that as part of the transition."
+“We'll discuss that as part of the transition.”
 
 Arjun turned a page.
 
@@ -460,25 +460,25 @@ The language was familiar. He had reviewed similar agreements for other senior e
 
 He recognized the careful distinction between a decision that had been made and a decision that had yet to be formally communicated.
 
-"Who takes over ORBIT?"
+“Who takes over ORBIT?”
 
-"Dev Malik will oversee the technical transition," Sofia said.
+“Dev Malik will oversee the technical transition,” Sofia said.
 
 Arjun looked up.
 
-"Dev?"
+“Dev?”
 
-"On an interim basis."
+“On an interim basis.”
 
-"Who takes over the commercial responsibilities?"
+“Who takes over the commercial responsibilities?”
 
 Elliot answered.
 
-"We'll announce the structure once it's finalized."
+“We'll announce the structure once it's finalized.”
 
 Arjun closed the document.
 
-"Of course."
+“Of course.”
 
 He looked again at the presentation on the wall.
 
@@ -492,15 +492,15 @@ Now the board wanted it gone.
 
 He pushed the document away.
 
-"I'll review the terms."
+“I'll review the terms.”
 
-"That's all we're asking," Sofia said.
+“That's all we're asking,” Sofia said.
 
 Arjun stood.
 
 Richard seemed ready to say something else, but Elliot raised a hand.
 
-"Arjun, can we speak privately for a moment?"
+“Arjun, can we speak privately for a moment?”
 
 The others began gathering their papers. Sofia remained seated until the two directors had disconnected. Richard left without looking at Arjun.
 
@@ -508,63 +508,63 @@ When the door closed, Elliot removed his glasses.
 
 For several seconds, neither man spoke.
 
-"You're taking this remarkably calm," Elliot said.
+“You're taking this remarkably calm,” Elliot said.
 
-"What would you prefer?"
+“What would you prefer?”
 
-"I expected you to challenge the decision."
+“I expected you to challenge the decision.”
 
-"I did."
+“I did.”
 
-"You know what I mean."
+“You know what I mean.”
 
 Arjun looked towards the window.
 
 The aircraft he had noticed earlier had disappeared into the clouds.
 
-"Would it change anything?"
+“Would it change anything?”
 
 Elliot put his glasses on the table.
 
-"Probably not."
+“Probably not.”
 
-"Then there's your answer."
+“Then there's your answer.”
 
 Elliot leaned forward.
 
-"This isn't how I wanted it to happen."
+“This isn't how I wanted it to happen.”
 
 Arjun almost smiled.
 
-"That makes two of us."
+“That makes two of us.”
 
-"The programme had become difficult to defend."
+“The programme had become difficult to defend.”
 
-"Then defend the decision. Don't pretend the entire thing was mine."
+“Then defend the decision. Don't pretend the entire thing was mine.”
 
-"I haven't said that."
+“I haven't said that.”
 
-"You didn't need to."
+“You didn't need to.”
 
 Elliot looked tired. Not guilty, exactly. Just tired.
 
-"The company needs to move forward."
+“The company needs to move forward.”
 
-"It always does."
+“It always does.”
 
-"Take the leave. Spend some time away. Let things settle."
+“Take the leave. Spend some time away. Let things settle.”
 
 Arjun watched him.
 
 There was something familiar about the phrasing. The suggestion that time would resolve a problem that nobody wanted to discuss directly.
 
-"Two weeks?"
+“Two weeks?”
 
-"At least."
+“At least.”
 
-"And after that?"
+“And after that?”
 
-"We'll speak."
+“We'll speak.”
 
 Arjun nodded.
 
@@ -572,15 +572,15 @@ He picked up his folder.
 
 At the door, he stopped.
 
-"One question, Elliot."
+“One question, Elliot.”
 
-"Go ahead."
+“Go ahead.”
 
-"Do you still believe ORBIT was the right strategy?"
+“Do you still believe ORBIT was the right strategy?”
 
 Elliot looked at him for a long moment.
 
-"That's no longer the question."
+“That's no longer the question.”
 
 Arjun waited.
 
@@ -610,13 +610,13 @@ His phone vibrated.
 
 A message from Meera.
 
-"Are you still coming home for dinner? Anya wants to know if you're taking her to practice."
+“Are you still coming home for dinner? Anya wants to know if you're taking her to practice.”
 
 He looked at the message for a moment.
 
 Then typed.
 
-"Yes. I'll be home."
+“Yes. I'll be home.”
 
 He put the phone away.
 
@@ -624,87 +624,87 @@ A knock came at the door.
 
 Dev Malik stood outside.
 
-"Got a minute?"
+“Got a minute?”
 
 Arjun placed the photograph back on the shelf.
 
-"Come in."
+“Come in.”
 
 Dev entered and closed the door behind him.
 
-"How bad?"
+“How bad?”
 
 Arjun looked at him.
 
-"You've heard?"
+“You've heard?”
 
-"People are talking."
+“People are talking.”
 
-"People always talk."
+“People always talk.”
 
 Dev glanced towards the corridor.
 
-"They've asked me to take over the technical transition."
+“They've asked me to take over the technical transition.”
 
-"I know."
+“I know.”
 
-"I didn't know until this morning."
+“I didn't know until this morning.”
 
 Arjun studied his former colleague.
 
 Dev had worked on ORBIT from its earliest technical design discussions. He knew the architecture, the vendor relationships and the dependencies better than most of the people who had attended the board meeting.
 
-"Are you comfortable with that?"
+“Are you comfortable with that?”
 
 Dev looked surprised.
 
-"With taking over?"
+“With taking over?”
 
-"With what's left of it."
+“With what's left of it.”
 
 Dev hesitated.
 
-"There's still a lot worth preserving."
+“There's still a lot worth preserving.”
 
-"Then preserve it."
+“Then preserve it.”
 
-"Without the commercial partnership?"
+“Without the commercial partnership?”
 
-"That's your problem now."
+“That's your problem now.”
 
 Dev looked at him for a few seconds.
 
-"You're really leaving?"
+“You're really leaving?”
 
 Arjun picked up the folder from his desk.
 
-"Apparently."
+“Apparently.”
 
 Dev gave a short, uncertain laugh.
 
-"I don't know what to say."
+“I don't know what to say.”
 
-"You don't have to say anything."
+“You don't have to say anything.”
 
-"People are going to think you failed."
+“People are going to think you failed.”
 
 Arjun looked at him.
 
-"They're entitled to think what they want."
+“They're entitled to think what they want.”
 
 Dev lowered his voice.
 
-"That's not what I meant."
+“That's not what I meant.”
 
-"I know."
+“I know.”
 
 There was another silence.
 
 Dev moved towards the door.
 
-"Take care of yourself, Arjun."
+“Take care of yourself, Arjun.”
 
-"You too."
+“You too.”
 
 After Dev left, Arjun opened his laptop.
 
@@ -720,39 +720,39 @@ At 11:26, Sofia's office sent him a revised leave arrangement.
 
 At 11:41, his executive assistant called.
 
-"Arjun, they're asking me to move your meetings."
+“Arjun, they're asking me to move your meetings.”
 
-"Move them to whom?"
+“Move them to whom?”
 
-"Dev for the technical reviews. The commercial meetings are being reassigned. I haven't received the final list yet."
+“Dev for the technical reviews. The commercial meetings are being reassigned. I haven't received the final list yet.”
 
-"All right."
+“All right.”
 
-"Should I keep your calendar open?"
+“Should I keep your calendar open?”
 
 He looked at the photograph on his desk.
 
-"No. You can close it."
+“No. You can close it.”
 
 There was a pause.
 
-"Understood."
+“Understood.”
 
 He heard her trying to find the right words.
 
-"Arjun, I've really enjoyed working with you."
+“Arjun, I've really enjoyed working with you.”
 
-"Thank you. You've been terrific."
+“Thank you. You've been terrific.”
 
-"Will you be back?"
+“Will you be back?”
 
 He looked out towards the airport.
 
-"I don't know."
+“I don't know.”
 
 He ended the call.
 
-A few minutes later, he received an invitation from Sofia's office for a separation discussion the following morning.
+A few minutes later, he received an invitation from Sofia's office for a separation discussion in two days' time.
 
 The subject line read:
 
@@ -768,11 +768,11 @@ He collected his phone, his wallet and the photograph of Meera and Anya. Everyth
 
 At the reception desk, the security officer stood up.
 
-"Leaving early today, Mr. Varma?"
+“Leaving early today, Mr. Varma?”
 
 Arjun smiled politely.
 
-"Something like that."
+“Something like that.”
 
 The lift doors closed.
 
@@ -782,7 +782,7 @@ On the thirty-second floor, his phone vibrated.
 
 An incoming message from an unknown number.
 
-"The first step is complete. Do not make any further contact until you hear from us."
+“The first step is complete. Do not make any further contact until you hear from us.”
 
 He read it once.
 
@@ -802,7 +802,7 @@ He stood for a moment beneath the glass canopy, watching the traffic move past t
 
 Then he walked towards the car park.
 
-Tomorrow, he would begin negotiating the terms of his departure.
+In two days, he would begin negotiating the terms of his departure.
 
 For now, he had promised his daughter he would take her to practice.
 
@@ -810,6 +810,6 @@ And he intended to keep that promise.
 
 <div class="sample-end">
   <strong>End of the sample</strong>
-  You have read Chapter 1 of <em>The Last Mile</em>.
+  You have read Chapter 1 of <em>08:42: The Last Mile</em>.
   <a href="{{ site.baseurl }}/the-last-mile/">Back to the book</a>
 </div>

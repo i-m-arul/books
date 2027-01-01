@@ -10,7 +10,7 @@ This is the author home of Arul Anand. The live site: **[i-m-arul.github.io](htt
 
 | | Book | |
 |---|---|---|
-| **The Last Mile** | [*A corporate aviation thriller*](books/the-last-mile/README.md) | [Read the sample →](https://i-m-arul.github.io/books/the-last-mile/) |
+| **08:42: The Last Mile** | [*A corporate aviation thriller*](books/the-last-mile/README.md) | [Read the sample →](https://i-m-arul.github.io/books/the-last-mile/) |
 
 ---
 
@@ -38,6 +38,6 @@ Arul Anand writes political fiction and thrillers.
 
 ## About This Repository
 
-This is the official author site and catalog. It hosts book information, synopses, reading pages, and links to purchase the books. Only a sample of *The Last Mile* is published here.
+This is the official author site and catalog. It hosts book information, synopses, reading pages, and links to purchase the books. Only a sample of *08:42: The Last Mile* is published here.
 
 © Arul Anand. All rights reserved.

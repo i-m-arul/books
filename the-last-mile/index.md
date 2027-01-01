@@ -1,7 +1,7 @@
 ---
 layout: default
 standalone: true
-title: "The Last Mile"
+title: "08:42: The Last Mile"
 ---
 <style>
 .book-index{max-width:760px;margin:0 auto;padding:2rem 1.5rem}
@@ -38,14 +38,14 @@ title: "The Last Mile"
 }
 </style>
 <div class="book-index">
-  <h1>The Last Mile</h1>
+  <h1>08:42: The Last Mile</h1>
   <p class="author">A corporate aviation thriller by Arul Anand</p>
 
-  <a href="{{ site.baseurl }}/the-last-mile/chapter-01/" class="start-btn">Read the sample &rarr;</a>
+  <a href="{{ site.baseurl }}/the-last-mile/prologue/" class="start-btn">Read the sample &rarr;</a>
 
   <div class="covers">
-    <img src="{{ site.baseurl }}/assets/covers/the-last-mile.jpg" alt="Front cover of The Last Mile">
-    <div class="back-cover" aria-label="Back cover of The Last Mile">
+    <img src="{{ site.baseurl }}/assets/covers/the-last-mile.jpg" alt="Front cover of 08:42: The Last Mile">
+    <div class="back-cover" aria-label="Back cover of 08:42: The Last Mile">
       <p class="bc-hook">A career destroyed. A rival's offer. A truth that changes everything.</p>
       <p>At 8:42 on a Tuesday morning, Arjun Varma understands that twenty years at Aeronova Airways are coming to an end. The board is stopping ORBIT, the programme he built to connect everything the airline knew about its passengers, and someone has to carry the blame.</p>
       <p>A year later, rival carrier Meridian Air asks for his help. It is a chance to prove what he was never allowed to finish. But the further he looks into the other side, the more familiar its architecture becomes.</p>
