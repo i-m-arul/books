@@ -49,7 +49,7 @@ title: "08:42: The Last Mile"
       <p class="bc-hook">A career destroyed. A rival's offer. A truth that changes everything.</p>
       <p>At 8:42 on a Tuesday morning, Arjun Varma understands that twenty years at Aeronova Airways are coming to an end. The board is stopping ORBIT, the programme he built to connect everything the airline knew about its passengers, and someone has to carry the blame.</p>
       <p>A year later, rival carrier Meridian Air asks for his help. It is a chance to prove what he was never allowed to finish. But the further he looks into the other side, the more familiar its architecture becomes.</p>
-      <p class="bc-foot"><strong>Arul Anand</strong> is an airline technology and data executive with sixteen years of experience in the aviation industry, working across technology platforms, data, analytics and enterprise transformation. <em>The Last Mile</em> is a work of fiction inspired by his interest in corporate strategy, institutional power and the human consequences of professional decisions.</p>
+      <p class="bc-foot"><strong>Arul Anand</strong> is a technologist and data/AI executive with sixteen years in aviation, working across airline commercial, operations and large-scale enterprise transformation. <em>The Last Mile</em>, a work of fiction, is inspired by his interest in corporate strategy, institutional power and the human consequences of professional decisions.</p>
     </div>
   </div>
 </div>
